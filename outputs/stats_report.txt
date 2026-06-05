@@ -1,0 +1,45 @@
+======================================================================
+Part 3 — Statistical Analysis: Responders vs Non-responders
+Melanoma patients · Miraclib treatment · PBMC samples
+Test: two-sided Mann-Whitney U  (α = 0.05)
+======================================================================
+
+Population : b_cell
+  N (resp / non-resp)  : 993 / 975
+  Mean % (resp)        : 9.798
+  Mean % (non-resp)    : 9.996
+  Mann-Whitney U       : 459968.0
+  p-value              : 0.055672
+  Conclusion           : not significant
+
+Population : cd8_t_cell
+  N (resp / non-resp)  : 993 / 975
+  Mean % (resp)        : 24.882
+  Mean % (non-resp)    : 24.944
+  Mann-Whitney U       : 478175.5
+  p-value              : 0.639058
+  Conclusion           : not significant
+
+Population : cd4_t_cell
+  N (resp / non-resp)  : 993 / 975
+  Mean % (resp)        : 30.538
+  Mean % (non-resp)    : 29.902
+  Mann-Whitney U       : 515277.5
+  p-value              : 0.01334
+  Conclusion           : *** SIGNIFICANT ***
+
+Population : nk_cell
+  N (resp / non-resp)  : 993 / 975
+  Mean % (resp)        : 14.841
+  Mean % (non-resp)    : 15.073
+  Mann-Whitney U       : 464546.5
+  p-value              : 0.12106
+  Conclusion           : not significant
+
+Population : monocyte
+  N (resp / non-resp)  : 993 / 975
+  Mean % (resp)        : 19.942
+  Mean % (non-resp)    : 20.084
+  Mann-Whitney U       : 466509.0
+  p-value              : 0.163126
+  Conclusion           : not significant

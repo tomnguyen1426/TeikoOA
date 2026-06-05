@@ -1,0 +1,21 @@
+======================================================================
+Part 4 — Subset Analysis
+Filter: Melanoma · Miraclib · PBMC · Baseline (time = 0)
+======================================================================
+
+Total samples in subset : 656
+
+Samples per project:
+  prj1: 384 samples
+  prj3: 272 samples
+
+Subjects by response (unique subjects):
+  Responders     : 331
+  Non-responders : 325
+
+Subjects by sex (unique subjects):
+  Male   : 344
+  Female : 312
+
+Average B-cell count — Melanoma males · Responders · Baseline:
+  10401.28

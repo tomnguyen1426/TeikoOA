@@ -1,0 +1,6 @@
+population,n_responders,n_non_responders,median_responders,median_non_responders,mannwhitney_U,p_value,significant_p05
+b_cell,993,975,9.798,9.996,459968.0,0.055672,False
+cd8_t_cell,993,975,24.882,24.944,478175.5,0.639058,False
+cd4_t_cell,993,975,30.538,29.902,515277.5,0.01334,True
+nk_cell,993,975,14.841,15.073,464546.5,0.12106,False
+monocyte,993,975,19.942,20.084,466509.0,0.163126,False
